@@ -8,4 +8,4 @@ Proyecto académico — Universidad Libre.
 
 ## Autores
 - Andrés Felipe Fonseca Ardila
-- [Nombre del compañero]
+- Andrés Felipe Mambuscay Reyes
